@@ -1,0 +1,8 @@
+// String indexOf() // value er nam diye index jante ex :indeof("hi")
+// String lastIndexOf() // lastindexof("varible_name")
+// String search() // search("value")
+// String match() //.match("value")
+// String matchAll()// matchAll("")
+// String includes() // .include("value")
+// String startsWith() // startswith("value")
+// String endsWith()    // endsWith("value")
